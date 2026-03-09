@@ -1,0 +1,17 @@
+.like-section {
+  margin: 2rem 0;
+  text-align: center;
+}
+.like-section button {
+  padding: 0.5rem 1.5rem;
+  font-size: 1.1rem;
+  border-radius: 20px;
+  border: none;
+  background: #e0e0e0;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.like-section button.liked {
+  background: #4caf50;
+  color: white;
+}
